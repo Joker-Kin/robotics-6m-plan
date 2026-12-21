@@ -1,0 +1,13 @@
+# 1. 回到仓库根目录
+cd ~/workspace/robotics-6m-plan
+
+# 2. 如果 week02/Day8 里有编译出来的无后缀程序，顺手删掉（只留 .cpp 和 .png）
+rm -f week02/Day8/day08_ref_ptr week02/Day8/day08_ptr_drill
+
+# 3. 检查待提交文件列表（确认都是你想上传的）
+git status
+
+# 4. 暂存、提交并推送到 GitHub
+git add .
+git commit -m "feat(w02-d08): add C++ reference and pointer drills"
+git push
